@@ -1,5 +1,5 @@
 # Ex.05 Restaurant Website
-# Date:
+# Date: 06/12/2026
 # AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
 
@@ -26,6 +26,296 @@ Validate the HTML code.
 Publish the website in the given URL.
 
 # PROGRAM:
+```
+//home.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saveetha Unavagam - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <img src="logo.jpeg" alt="Logo">
+    <h1>SAVEETHA UNAVAGAM</h1>
+  </header>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="admin.html">Administration</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="container">
+    <section class="banner">
+      <h2>30% Off This Weekend</h2>
+      <p>Enjoy authentic South Indian meals, biriyani, and snacks freshly prepared every day. Visit Saveetha Unavagam this weekend to enjoy a flat 30% discount on all combos.</p>
+    </section>
+
+    <section class="grid-3">
+      <div class="card home-card">
+        <h3>Our New Menu</h3>
+        <img src="biriyani.jpg" alt="Our New Menu">
+        <p>Explore our freshly updated menu featuring traditional biriyani, crispy dosai, parotta, chicken 65, and refreshing ice creams made with quality ingredients.</p>
+        <a href="menu.html">See our new menu</a>
+      </div>
+
+      <div class="card home-card">
+        <h3>Book a table</h3>
+        <img src="book.jpg" alt="Book a table">
+        <p>Reserve your table in advance for family lunches, student gatherings, or quick evening dinners without waiting during peak hours.</p>
+        <a href="contact.html">Book your table now</a>
+      </div>
+
+      <div class="card home-card">
+        <h3>Opening Hours</h3>
+        <img src="chef.jpg" alt="Opening Hours">
+        <p>We serve hot breakfast, lunch, and dinner throughout the week.</p>
+        <p>
+          Mon - Fri: 8AM - 8PM<br>
+          Sat: 10AM - 8PM<br>
+          Sun: 12PM - 3PM
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <img src="logo.jpeg" alt="Footer Logo">
+    <p>Designed and Developed by <strong>Pukazh Gnana Vaendhar J</strong></p>
+  </footer>
+
+</body>
+</html>
+```
+```
+//menu.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saveetha Unavagam - Menu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>SAVEETHA UNAVAGAM</h1>
+  </header>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="admin.html">Administration</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="container">
+    <h2 class="page-title">Our Menu</h2>
+
+    <section class="grid-4">
+      <div class="card">
+        <img src="icecream.jpg" alt="Ice Creams">
+        <h3>ICE CREAMS</h3>
+        <p class="price">100</p>
+      </div>
+
+      <div class="card">
+        <img src="chickenrice.jpg" alt="Chicken Rice">
+        <h3>CHICKEN RICE</h3>
+        <p class="price">180</p>
+      </div>
+
+      <div class="card">
+        <img src="biriyani.jpg" alt="Biriyani">
+        <h3>BIRIYANI</h3>
+        <p class="price">230</p>
+      </div>
+
+      <div class="card">
+        <img src="chapathi.jpg" alt="Chapati">
+        <h3>CHAPATI</h3>
+        <p class="price">200</p>
+      </div>
+
+      <div class="card">
+        <img src="chicken65.jpg" alt="Chicken 65">
+        <h3>CHICKEN 65</h3>
+        <p class="price">150</p>
+      </div>
+
+      <div class="card">
+        <img src="mioamore.jpg" alt="Mio Amore">
+        <h3>HONEY BEE CAKE</h3>
+        <p class="price">250</p>
+      </div>
+
+      <div class="card">
+        <img src="mandibiriyani.jpg" alt="Mandhi Rice">
+        <h3>MANDHI RICE</h3>
+        <p class="price">1200</p>
+      </div>
+
+      <div class="card">
+        <img src="parotta.jpg" alt="Parotta">
+        <h3>PAROTTA</h3>
+        <p class="price">160</p>
+      </div>
+
+      <div class="card">
+        <img src="idly.jpg" alt="Idly">
+        <h3>IDLY</h3>
+        <p class="price">100</p>
+      </div>
+
+      <div class="card">
+        <img src="dosa.jpg" alt="Dosai">
+        <h3>DOSAI</h3>
+        <p class="price">120</p>
+      </div>
+
+      <div class="card">
+        <img src="poori.jpg" alt="Poori Masala">
+        <h3>POORI MASALA</h3>
+        <p class="price">130</p>
+      </div>
+
+      <div class="card">
+        <img src="coffee.jpg" alt="Filter Coffee">
+        <h3>FILTER COFFEE</h3>
+        <p class="price">60</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <img src="logo.jpeg" alt="Footer Logo">
+    <p>Designed and Developed by <strong>Pukazh Gnana Vaendhar J</strong></p>
+  </footer>
+
+</body>
+</html>
+```
+```
+//admin.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saveetha Unavagam - Administration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>SAVEETHA UNAVAGAM</h1>
+  </header>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="admin.html">Administration</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="container">
+    <h2 class="page-title">Administration Team</h2>
+
+    <section class="grid-3">
+      <div class="card">
+        <img src="p1.jpg" alt="Founder">
+        <h3>BARATH</h3>
+        <p class="price">Founder & Managing Director</p>
+      </div>
+
+      <div class="card">
+        <img src="p2.jpg" alt="Head Chef">
+        <h3>ARJUN MENON</h3>
+        <p class="price">Executive Head Chef</p>
+      </div>
+
+      <div class="card">
+        <img src="p3.jpg" alt="Manager">
+        <h3>SHARINIKA</h3>
+        <p class="price">Operations Manager</p>
+      </div>
+
+      <div class="card">
+        <img src="p4.jpg" alt="Sous Chef">
+        <h3>KARTHIK RAJA</h3>
+        <p class="price">Senior Sous Chef</p>
+      </div>
+
+      <div class="card">
+        <img src="p5.jpg" alt="Guest Relations">
+        <h3>DIVYA KRISHNAN</h3>
+        <p class="price">Guest Relations Manager</p>
+      </div>
+
+      <div class="card">
+        <img src="p6.jpg" alt="Quality Officer">
+        <h3>SURESH KUMAR</h3>
+        <p class="price">Food Safety & Quality Officer</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <img src="logo.jpeg" alt="Footer Logo">
+    <p>Designed and Developed by <strong>Pukazh Gnana Vaendhar J</strong></p>
+  </footer>
+
+</body>
+</html>
+```
+```
+//contact.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Saveetha Unavagam - Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>SAVEETHA UNAVAGAM</h1>
+  </header>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="admin.html">Administration</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="container">
+    <h2 class="page-title">Contact Us</h2>
+
+    <div class="contact-box">
+      <p><strong>Address:</strong> Saveetha Nagar, Thandalam, Chennai, Tamil Nadu - 602105</p>
+      <p><strong>Phone:</strong> +91 98765 43210</p>
+      <p><strong>Email:</strong> saveethaunavagam@gmail.com</p>
+      <p><strong>Opening Hours:</strong> Mon - Fri: 2pm - 10pm | Sat: 2pm - 11pm | Sun: 2pm - 9pm</p>
+    </div>
+  </div>
+
+  <footer>
+    <img src="logo.jpeg" alt="Footer Logo">
+    <p>Designed and Developed by <strong>Pukazh Gnana Vaendhar J</strong></p>
+  </footer>
+
+</body>
+</html>
+```
 # OUTPUT:
+website/Screenshot (62).png
+website/Screenshot (63).png
+website/Screenshot (64).png
+website/Screenshot (65).png
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
