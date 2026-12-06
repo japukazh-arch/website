@@ -1,4 +1,4 @@
-# Ex.05 Restaurant Website
+# EX 05 - Restaurant Website
 # Date: 06/12/2026
 # AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -28,6 +28,7 @@ Publish the website in the given URL.
 # PROGRAM:
 ```
 //home.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -93,6 +94,7 @@ Publish the website in the given URL.
 ```
 ```
 //menu.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -201,6 +203,7 @@ Publish the website in the given URL.
 ```
 ```
 //admin.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -273,6 +276,7 @@ Publish the website in the given URL.
 ```
 ```
 //contact.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -312,10 +316,190 @@ Publish the website in the given URL.
 </body>
 </html>
 ```
+```
+//style.css
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e6d819;
+  color: #1f1f1f;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 22px 15px;
+}
+
+header img {
+  height: 55px;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #1f1f1f;
+}
+
+/* Full-width Dark Navigation Bar */
+nav {
+  background-color: #333333;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  color: #e6d819;
+}
+
+/* Main Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 20px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #1f1f1f;
+}
+
+/* Home Banner */
+.banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("biriyani.jpg") center/cover;
+  color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.banner h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* Grids */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Cards matching reference screenshot */
+.card {
+  background-color: #f4f4ee;
+  border: 1px solid #c9c9be;
+  border-radius: 6px;
+  padding: 14px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #1f1f1f;
+}
+
+.card p {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.home-card {
+  text-align: left;
+  padding: 18px;
+}
+
+.home-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.home-card a {
+  color: #1a4d8f;
+  font-weight: bold;
+}
+
+/* Contact Box */
+.contact-box {
+  background-color: #f4f4ee;
+  border: 1px solid #c9c9be;
+  border-radius: 6px;
+  padding: 30px;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 2;
+}
+
+/* Footer */
+footer {
+  background-color: #333333;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  margin-top: 35px;
+  font-size: 0.95rem;
+}
+
+footer img {
+  height: 40px;
+  background-color: #ffffff;
+  padding: 3px;
+  border-radius: 4px;
+}
+```
 # OUTPUT:
-website/Screenshot (62).png
-website/Screenshot (63).png
-website/Screenshot (64).png
-website/Screenshot (65).png
+
+<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/565cba33-8985-4390-bfe1-92812f3e6b55" />
+
+<img width="1920" height="1080" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/2055d6de-a88c-4445-9f4c-8fd8105853ac" />
+
+<img width="1920" height="1080" alt="Screenshot (64)" src="https://github.com/user-attachments/assets/174f4ef4-8a92-4a9d-b276-bfb3b36b2ef5" />
+
+<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/35b8c79c-c4f8-447e-9660-e227369baf92" />
+
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
