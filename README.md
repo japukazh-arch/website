@@ -304,7 +304,7 @@ Publish the website in the given URL.
       <p><strong>Address:</strong> Saveetha Nagar, Thandalam, Chennai, Tamil Nadu - 602105</p>
       <p><strong>Phone:</strong> +91 98765 43210</p>
       <p><strong>Email:</strong> saveethaunavagam@gmail.com</p>
-      <p><strong>Opening Hours:</strong> Mon - Fri: 2pm - 10pm | Sat: 2pm - 11pm | Sun: 2pm - 9pm</p>
+      <p><strong>Opening Hours:</strong> Mon - Fri: 8AM - 10PM | Sat: 10AM - 8PM | Sun: 12PM - 3PM</p>
     </div>
   </div>
 
@@ -386,7 +386,7 @@ nav a:hover {
 
 /* Home Banner */
 .banner {
-  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("biriyani.jpg") center/cover;
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("mandibiriyani.jpg") center/cover;
   color: #ffffff;
   padding: 40px 30px;
   border-radius: 12px;
@@ -493,13 +493,13 @@ footer img {
 ```
 # OUTPUT:
 
-<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/565cba33-8985-4390-bfe1-92812f3e6b55" />
+<img width="1920" height="1080" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/2b80bae4-78a1-47bf-8ac8-ffda0022d1ef" />
 
-<img width="1920" height="1080" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/2055d6de-a88c-4445-9f4c-8fd8105853ac" />
+<img width="1920" height="1080" alt="Screenshot (67)" src="https://github.com/user-attachments/assets/b43d7db0-7608-4402-9be4-e87013c9b61c" />
 
-<img width="1920" height="1080" alt="Screenshot (64)" src="https://github.com/user-attachments/assets/174f4ef4-8a92-4a9d-b276-bfb3b36b2ef5" />
+<img width="1920" height="1080" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/c63577fd-ff3b-4f72-9119-91f31029d9d6" />
 
-<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/35b8c79c-c4f8-447e-9660-e227369baf92" />
+<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/0182837f-17a3-461e-9d6f-55ed7c8286cc" />
 
 # RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
