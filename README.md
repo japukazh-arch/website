@@ -28,6 +28,7 @@ Publish the website in the given URL.
 # PROGRAM:
 ```
 //home.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -93,6 +94,7 @@ Publish the website in the given URL.
 ```
 ```
 //menu.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -201,6 +203,7 @@ Publish the website in the given URL.
 ```
 ```
 //admin.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -227,7 +230,7 @@ Publish the website in the given URL.
     <section class="grid-3">
       <div class="card">
         <img src="p1.jpg" alt="Founder">
-        <h3>BARATH</h3>
+        <h3>BARATH BARANI</h3>
         <p class="price">Founder & Managing Director</p>
       </div>
 
@@ -239,7 +242,7 @@ Publish the website in the given URL.
 
       <div class="card">
         <img src="p3.jpg" alt="Manager">
-        <h3>SHARINIKA</h3>
+        <h3>SHARINIKA CB</h3>
         <p class="price">Operations Manager</p>
       </div>
 
@@ -273,6 +276,7 @@ Publish the website in the given URL.
 ```
 ```
 //contact.html
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -311,6 +315,181 @@ Publish the website in the given URL.
 
 </body>
 </html>
+```
+```
+//style.css
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #e6d819;
+  color: #1f1f1f;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 22px 15px;
+}
+
+header img {
+  height: 55px;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #1f1f1f;
+}
+
+/* Full-width Dark Navigation Bar */
+nav {
+  background-color: #333333;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+nav a:hover {
+  color: #e6d819;
+}
+
+/* Main Container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px 20px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #1f1f1f;
+}
+
+/* Home Banner */
+.banner {
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("mandibiriyani.jpg") center/cover;
+  color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.banner h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+/* Grids */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* Cards matching reference screenshot */
+.card {
+  background-color: #f4f4ee;
+  border: 1px solid #c9c9be;
+  border-radius: 6px;
+  padding: 14px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #1f1f1f;
+}
+
+.card p {
+  font-size: 0.92rem;
+  line-height: 1.45;
+  margin-bottom: 8px;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.home-card {
+  text-align: left;
+  padding: 18px;
+}
+
+.home-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+}
+
+.home-card a {
+  color: #1a4d8f;
+  font-weight: bold;
+}
+
+/* Contact Box */
+.contact-box {
+  background-color: #f4f4ee;
+  border: 1px solid #c9c9be;
+  border-radius: 6px;
+  padding: 30px;
+  max-width: 650px;
+  margin: 0 auto;
+  line-height: 2;
+}
+
+/* Footer */
+footer {
+  background-color: #333333;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  margin-top: 35px;
+  font-size: 0.95rem;
+}
+
+footer img {
+  height: 40px;
+  background-color: #ffffff;
+  padding: 3px;
+  border-radius: 4px;
+}
 ```
 # OUTPUT:
 website/Screenshot (62).png
